@@ -1,0 +1,268 @@
+{
+  "Alexisonfire - Born & Raised (LIVE in St. Catharines, ON 2022)": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files",
+    "get_album_art"
+  ],
+  "Alexisonfire - Alexisonfire": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - \u201cWatch Out!\u201d": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - Crisis": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - Old Crows  Young Cardinals": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - Dog\u2019s Blood": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - Live at Copps": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Alexisonfire - Otherness": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Attack In Black - marriage [2007]": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Attack In Black - years (by one thousand fingertips) [2009]": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Ceremonial Snips - The Skill To Kill": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files"
+  ],
+  "Ceremonial Snips - Fuck The Pain Bring The Noise": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files"
+  ],
+  "Ceremonial Snips - Check Your Audio (Live)": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files",
+    "get_album_art"
+  ],
+  "Daniel Romano - Modern Pressure": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - A Calculated Use of Sound": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files",
+    "repair_missing_metadata"
+  ],
+  "Protest the Hero - Kezia": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Fortress": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Fortress (Instrumental)": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Scurrilous": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Volition": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Kezia (Remaster)": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files"
+  ],
+  "Protest the Hero - Caravan": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Pacific Myth (Instrumental)": [
+    "clear_unwanted_metadata",
+    "analyze_flac_quality",
+    "cleanup_files"
+  ],
+  "Protest the Hero - Fabula & Syuzhet": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "clear_unwanted_metadata"
+  ],
+  "Protest the Hero - Palimpsest": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Shapeshifter": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Apparition": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Exoplanet": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Intrinsic": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Language (Rediscovered Edition)": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Clairvoyant": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Our Bones": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "clear_unwanted_metadata"
+  ],
+  "The Contortionist - Retrospective Live From Atlanta (Box Set)": [
+    "analyze_flac_quality",
+    "rename_song_files",
+    "rename_album_folder",
+    "cleanup_files",
+    "repair_missing_metadata",
+    "get_album_art",
+    "clear_unwanted_metadata"
+  ]
+}
